@@ -21,8 +21,8 @@ public class Main {
                 arr[i] = number;
             }
 
-            boolean firstNumEqualToLast = arr[0] == arr[arr.length - 1];
-            System.out.println("Is first number equal to the last number? " + firstNumEqualToLast);
+            boolean isFirstNumEqualToLast = arr[0] == arr[arr.length - 1];
+            System.out.println("Is first number equal to the last number? " + isFirstNumEqualToLast);
         }
 
         // 2. Write a Java program to find the numbers greater than the average of the numbers of a given array.
